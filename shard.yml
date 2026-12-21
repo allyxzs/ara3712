@@ -1,0 +1,10 @@
+name: ara3712
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Clocks & Hours Clock & Angle Calculator — works clock math for clock days: decimal hour, hour- and minute-hand angles and the UTC hour from your own offset (no live clock) (ARA 3712, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3712:
+    main: src/main.cr
