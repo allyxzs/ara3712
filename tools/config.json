@@ -1,0 +1,33 @@
+{
+ "n": 3712,
+ "name": "Clocks & Hours Clock & Angle Calculator",
+ "function": "works clock math for clock days: decimal hour, hour- and minute-hand angles and the UTC hour from your own offset (no live clock)",
+ "palette": "#facc15",
+ "layout": "rail",
+ "port": 37120,
+ "defaults": [
+  9.0,
+  30.0,
+  -3.0,
+  0.0
+ ],
+ "result": [
+  9.5,
+  285.0,
+  180.0,
+  12.5
+ ],
+ "inputs": [
+  "Hour (0-23, fixed demo: 9)",
+  "Minutes (0-59)",
+  "UTC offset (hours, east +)",
+  "Offset minutes"
+ ],
+ "outputs": [
+  "Decimal hour",
+  "Hour-hand angle (deg)",
+  "Minute-hand angle (deg)",
+  "UTC decimal hour"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"62\" r=\"44\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"8\"/><path d=\"M60 62 V34 M60 62 L82 74\" stroke=\"#facc15\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M60 8 V18 M42 14 L48 22 M78 14 L72 22\" stroke=\"#facc15\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
